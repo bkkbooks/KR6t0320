@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0320/v1
+canonical_location: https://kanripo.org/bkk/KR6t0320/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0320_001.yaml, hash: 'sha256:78e7d95ae4cb52db93d0af72441a1f50de785b265cad959673ee3266f8dda353'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0320_001.markers.yaml, hash: 'sha256:e85c019cf02d650829df1d40c048955a432a34a7c5c3d9a49b6e9a9a3772e6a1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 5045
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0320_T_001-0274b10.h.1
+    span:
+    - body
+    - 0
+    - 5045
+  label: 淨土二藏二教略頌一百六十六
+  type: section
+  level: 2
+metadata:
+  title: 淨土二藏二教略頌
+  identifiers:
+    krp: KR6t0320
+    canon: T
+    vol: '83'
+    'no': '2614'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0320.xml
+  edition:
+    short: bkk
+hash: sha256:3a39c46a7de907e545536ddef1384763c1dbd238b8a1b92dc6b00c7547030286
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
